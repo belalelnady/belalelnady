@@ -1,10 +1,12 @@
-![Belal Elnady, Software Engineer. Under a red moon, a blue gopher forges a glowing sword marked PROBLEM above four casting molds labeled CI/CD, Docker, K8s, and AWS.](assets/forge.gif)
+[![Software Engineer. LinkedIn profile. A blue gopher forges a glowing sword marked PROBLEM above casting molds labeled CI/CD, Docker, K8s, and AWS.](assets/forge.gif)](https://www.linkedin.com/in/belal-elnady/)
 
 ### Hi, I’m [Belal](https://www.linkedin.com/in/belal-elnady/) 👋
 
-I’m a software engineer from Egypt. I build web applications from scratch, fix bugs in existing code, and Migirate applications to new servers or the cloud.
+I’m a software engineer from Egypt. I build web applications from scratch, fix bugs in existing code, and migrate applications to new servers or the cloud.
 
-I automate application lifecycle and create CICD pipelines for building, testing and security checks so teams can release updates safely.
+I automate the application lifecycle and create CI/CD pipelines for builds, tests, and security checks so teams can release updates safely.
+
+**Email** [belalelnadyz@gmail.com](mailto:belalelnadyz@gmail.com) · **Phone** +201123207001
 
 #### 📚 Books I’m reading
 
