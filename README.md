@@ -1,16 +1,12 @@
-![Belal Elnady, Software Engineer. A gopher forges a Go block on a foundation of CI/CD, Docker, Kubernetes, and AWS.](assets/forge.gif)
+![Belal Elnady, Software Engineer. Under a red moon, a blue gopher forges a glowing sword marked PROBLEM above four casting molds labeled CI/CD, Docker, K8s, and AWS.](assets/forge.gif)
 
-I’m **Belal**, a software engineer from Egypt. After a year and a half in DevOps, I’m making **Go** my main language. I’m learning it by building APIs and command-line tools.
+### Hi, I’m [Belal](https://www.linkedin.com/in/belal-elnady/) 👋
 
-### What I’m building in Go
+I’m a software engineer from Egypt. I build web applications from scratch, fix bugs in existing code, and move applications to new servers or the cloud.
 
-- **[Chirpy](https://github.com/belalelnady/chirpy)** is a social network API built with `net/http` and PostgreSQL. I used it to learn how to authenticate users, revoke refresh tokens, and handle webhooks.
-- **[Gator](https://github.com/belalelnady/gator)** checks RSS feeds on a schedule and saves new posts to PostgreSQL so you can browse them in your terminal.
+I automate testing and security checks so teams can release updates safely.
 
-### Backend and infrastructure work
+#### 📚 Books I’m reading
 
-- **DevOps** · I ran Docker services, managed Jenkins releases, and configured NGINX for load balancing and TLS termination. My [Solution Plus pipeline](https://github.com/belalelnady/solution_plus_project_automated_pipeline) tests and scans builds, deploys to Kubernetes, and rolls back failed releases.
-- **Tender search** · I helped build a construction tender platform with Python and FastAPI and deployed it on AWS. I built the document search workflow with LangGraph, LangChain, and Qdrant.
-- **Payments** · I connected Tamara and Tabby to GoHighLevel and made sure retrying a webhook wouldn’t record the same payment twice.
-
-**Certified Kubernetes Administrator** · **AWS Certified Cloud Practitioner** · [LinkedIn](https://www.linkedin.com/in/belal-elnady/)
+- [Designing Data-Intensive Applications](https://martin.kleppmann.com/2017/03/27/designing-data-intensive-applications.html) by Martin Kleppmann
+- [The Pragmatic Programmer](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/) by Andy Hunt and Dave Thomas
