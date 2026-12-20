@@ -2,9 +2,9 @@
 
 ### Hi, I’m [Belal](https://www.linkedin.com/in/belal-elnady/) 👋
 
-I’m a software engineer from Egypt. I build web applications from scratch, fix bugs in existing code, and move applications to new servers or the cloud.
+I’m a software engineer from Egypt. I build web applications from scratch, fix bugs in existing code, and Migirate applications to new servers or the cloud.
 
-I automate testing and security checks so teams can release updates safely.
+I automate application lifecycle and create CICD pipelines for building, testing and security checks so teams can release updates safely.
 
 #### 📚 Books I’m reading
 
